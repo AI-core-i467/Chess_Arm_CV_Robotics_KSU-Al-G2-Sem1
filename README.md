@@ -1,5 +1,5 @@
 # Chess_Arm_CV_Robotics_KSU-Al-G2-Sem1
-#Chess Game Project using Raspberry Pi and python with GUI #
+## Chess Game Project using Raspberry Pi and python with GUI #
 
 This project aims to develop an intelligent robotic chess-playing system that combines Computer Vision, Embedded Systems, and Robotics to create an automated chess-playing experience. The system is designed to recognize chessboard conditions, identify chess pieces, process game movements, and execute physical chess moves using a robotic arm.
 
