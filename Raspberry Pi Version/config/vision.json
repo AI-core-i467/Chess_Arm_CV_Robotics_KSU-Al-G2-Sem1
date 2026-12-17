@@ -1,0 +1,51 @@
+{
+  "port": "COM10",
+  "baud": "460800",
+  "a1_corner": "أسفل يمين",
+  "files_axis": "أفقي",
+  "show_grid": true,
+  "mirror": true,
+  "flip": false,
+  "rotate_ccw": 90,
+  "debug_occupancy": false,
+  "verify_stockfish_moves": true,
+  "average_frames": 1,
+  "calibration": {
+    "square_colors_lab": [
+      [
+        199.5,
+        122.0,
+        164.0
+      ],
+      [
+        137.0,
+        142.5,
+        150.0
+      ]
+    ],
+    "manual_corners": {
+      "normalized": [
+        [
+          0.05219206586480141,
+          0.08294209837913513
+        ],
+        [
+          0.9728600978851318,
+          0.07042253762483597
+        ],
+        [
+          0.9582463502883911,
+          0.7809076905250549
+        ],
+        [
+          0.05010438337922096,
+          0.7636932730674744
+        ]
+      ],
+      "frame_size": [
+        480,
+        640
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Chess rules, board-state handling, and Stockfish integration
+python-chess>=1.999,<2
+
+# Vision processing and desktop image display
+numpy>=1.26,<3
+opencv-python-headless>=4.9,<6
+Pillow>=10,<12
+
+# ESP32 camera and arm serial connections
+pyserial>=3.5,<4

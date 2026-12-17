@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess Arm</title>
+  <link rel="stylesheet" href="/web/style.css?v=2">
+</head>
+<body>
+<div class="app-shell">
+  <header class="app-header">
+    <h1>Chess Arm</h1>
+    <nav class="tabs" aria-label="Pages">
+      <button class="tab active" data-page="play">Play</button>
+      <button class="tab" data-page="arm">Arm</button>
+    </nav>
+    <div class="header-actions">
+      <button class="button accent" data-action="connect">Connect system</button>
+      <button class="button" data-action="disconnect">Disconnect system</button>
+    </div>
+  </header>
+
+  <main id="pages">
+    <section class="page play-page active" id="page-play">
+      <div class="play-left">
+        <div class="visual-pair">
+          <section class="card visual-card camera-card">
+            <h2>Camera</h2>
+            <div id="visionFrameWrap" class="vision-frame-wrap"><div id="visionPlaceholder">Waiting for camera frame</div><img id="visionFrame" alt="Live camera frame"><canvas id="edgeCanvas"></canvas></div>
+            <div id="playCameraStatus" class="muted visual-footer">Camera disconnected</div>
+          </section>
+          <section class="card visual-card board-card">
+            <h2>Chess board</h2>
+            <div class="board-host"><div id="chessBoard" class="chess-board"></div></div>
+            <div class="muted visual-footer">Click a piece, then its destination</div>
+          </section>
+        </div>
+      </div>
+      <aside class="control-panel">
+        <section class="card"><h2>Vision control</h2><p>Click Play to capture the starting baseline. Refresh checks the next move.</p>
+          <div class="button-row"><button id="playButton" class="button accent" data-action="play">Play</button><button class="button" data-action="manual-edges">Select edges manually</button><button class="button" data-action="auto-edges">Auto detect edges</button></div>
+          <div id="edgeStatus" class="muted">Grid is always shown. Manual corners use the current frame.</div>
+          <div class="verify-option">Stockfish moves are verified automatically after the arm returns HOME.</div>
+        </section>
+        <section class="card game-card"><h2>Game</h2><p id="gameMessage">Click Play to start. The camera will capture the baseline.</p><div class="gold" id="evaluation">Evaluation: —</div><div class="always-on">Stockfish → arm: ON</div><div id="engineStatus" class="muted">Stockfish: checking…</div>
+          <div class="engine-inputs"><label>Skill <input id="skill" type="number" min="0" max="20" step="1"></label><label>Think ms <input id="thinkMs" type="number" min="100" max="10000" step="100"></label></div>
+          <div class="button-row"><button class="button" data-action="new">New game</button><button class="button" data-action="undo">Undo</button><button class="button" data-action="flip">Flip board</button></div>
+          <div class="button-row"><button class="button" data-action="resync">Resync camera</button></div>
+          <div id="moves" class="moves-list"></div>
+        </section>
+        <section class="card arm-controls"><h2>Arm controls</h2><div class="button-row"><button class="button" data-action="stop">Stop</button><button id="playMotorButton" class="button" data-action="motors">Enable motors</button><button class="button" data-action="home">HOME</button></div><div id="playArmStatus" class="muted">Connecting to the arm…</div></section>
+      </aside>
+      <aside class="play-right">
+        <section class="card terminal-card">
+          <div class="terminal-heading"><h2>System terminal</h2><div class="terminal-tools"><label>Filter <select id="terminalFilter"><option>All</option><option>Arm</option><option>Vision</option><option>Camera</option><option>Game</option><option>Stockfish</option><option>Panel</option><option>System</option><option>Input</option></select></label><button id="clearTerminal" class="button">Clear</button></div></div>
+          <div id="terminalOutput" class="terminal-output" aria-live="polite"></div>
+          <form id="terminalForm" class="terminal-form"><span>&gt;</span><input id="terminalInput" autocomplete="off" placeholder="help · play · a1-->a3"><button class="button accent">Send</button></form>
+        </section>
+        <section class="card occupancy-card"><h2>Occupancy 8×8</h2><p>Green: match · red: different · amber: uncertain.</p><div class="occupancy-wrap"><div class="occupancy" id="playOccupancy"></div><div><div id="playOccupancyStatus" class="muted">Waiting for a camera frame</div><div id="panelStatus" class="muted">LCD and buttons share the camera bridge.</div></div></div></section>
+      </aside>
+    </section>
+
+    <section class="page arm-page" id="page-arm">
+      <section class="card arm-connection"><h2>Connection</h2><p>The arm connects at app startup and motors enable after the arm responds. Connect system in the header to reconnect.</p><div class="inline-controls"><button class="button" data-action="stop">Stop arm</button><span id="armPageStatus" class="muted">Connecting to the arm…</span><button id="motorButton" class="button" data-action="motors">Release motors</button><label><input id="calibrationConfirmed" type="checkbox"> Calibration confirmed</label></div></section>
+      <section class="card arm-test"><h2>Test a square</h2><p>Picks a piece up on one square and sets it down on another. Motors must be on.</p><div class="test-controls"><div id="testBoard" class="test-board"></div><div class="test-actions"><div id="testSelection" class="muted">Click a source square, then a destination.</div><button class="button accent" data-action="test-move">Move</button><button class="button" data-action="clear-test">Clear squares</button></div></div><div class="jog-controls"><select id="jogAxis"><option>CH0 base</option><option>CH1 shoulder</option><option>CH2 elbow</option><option>CH3 wrist rot</option><option>CH4 wrist tilt</option><option>CH5 gripper</option></select><button class="button" data-action="jog-minus">-2°</button><button class="button" data-action="jog-plus">+2°</button><button class="button" data-action="dry-run">Dry-run paths</button></div><div id="jogStatus" class="muted">Jog is available after the motors are enabled.</div></section>
+      <section class="card arm-setup"><h2>Arm setup &amp; preview</h2><p>استخدم تطبيق Arm Control لضبط زوايا المفاصل يدويًا. هذه الصفحة مخصصة لأوامر النقل ومعايرة الرقعة.</p><div class="button-row"><button class="button" data-action="home">HOME</button><button class="button" data-action="assembly">تركيب الأذرع</button><button class="button" data-action="edit-home">تعديل HOME</button><button class="button" data-action="edit-servo">معايرة السيرفوهات</button><button class="button" data-action="maximize-arm">تكبير الرسم</button></div><div class="muted">Live arm preview</div><svg id="armPreview" viewBox="0 0 800 260" role="img" aria-label="Live arm preview"></svg><div id="workspaceSummary" class="muted">أدخل أطوال الروابط في المعايرة.</div></section>
+      <section class="card geometry"><h2>Board geometry</h2><p>Millimetres from the arm base. Servo limits stay in config/arm.json and Arm Control.</p><div id="geometryFields" class="geometry-grid"></div><div class="button-row"><button class="button accent" data-action="save-geometry">Save geometry</button></div></section>
+    </section>
+  </main>
+  <footer class="status-bar"><span id="engineChip">Engine: —</span><span id="usbChip">USB: checking</span><span id="cameraChip">Camera: off</span><span id="armChip">Arm: off</span></footer>
+</div>
+<dialog id="editDialog"><form method="dialog"><h2 id="dialogTitle"></h2><div id="dialogBody"></div><div id="dialogStatus" class="muted"></div><div class="button-row"><button id="dialogCurrent" class="button" type="button" hidden>Use current angles</button><button class="button" value="cancel">Cancel</button><button id="dialogSave" class="button accent" type="button">Save</button></div></form></dialog>
+<script src="/web/app.js" defer></script>
+</body></html>

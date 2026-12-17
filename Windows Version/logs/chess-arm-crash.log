@@ -1,0 +1,680 @@
+[VISION] Bridge: USB_READY
+[VISION] Bridge: USB_BRIDGE_READY
+[VISION] Bridge: CAMERA_PROBE_ATTEMPT|1/3
+[VISION] Bridge: CAMERA_READY_CACHED
+[VISION] Bridge: CAMERA_READY_ACK
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: UART_STALE_DROPPED|8207 bytes
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20820 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20820 bytes
+[VISION] Bridge: JPEG_RX_DONE|20820 bytes
+[VISION] Bridge: CRC_OK|20820 bytes
+[VISION] Bridge: USB_SEND_DONE|20820 bytes
+[VISION] Bridge: FRAME_STATS|ok=24 fail=0 retry=0 bytes=20820 ms=2431 heap=276920
+[VISION] Baseline saved (mode=start)
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20680 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20680 bytes
+[VISION] Bridge: JPEG_RX_DONE|20680 bytes
+[VISION] Bridge: CRC_OK|20680 bytes
+[VISION] Recovered move candidate from occupancy map: d2-->d4
+[VISION] Detected move; checking legality immediately: d2-->d4
+[VISION] Bridge: USB_SEND_DONE|20680 bytes
+[VISION] Bridge: FRAME_STATS|ok=25 fail=0 retry=0 bytes=20680 ms=1033 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|18231 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|18231 bytes
+[VISION] Bridge: JPEG_RX_DONE|18231 bytes
+[VISION] Bridge: CRC_OK|18231 bytes
+[VISION] Bridge: USB_SEND_DONE|18231 bytes
+[VISION] Bridge: FRAME_STATS|ok=26 fail=0 retry=0 bytes=18231 ms=986 heap=279992
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20933 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20933 bytes
+[VISION] Bridge: JPEG_RX_DONE|20933 bytes
+[VISION] Bridge: CRC_OK|20933 bytes
+[VISION] Bridge: USB_SEND_DONE|20933 bytes
+[VISION] Bridge: FRAME_STATS|ok=27 fail=0 retry=0 bytes=20933 ms=1054 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20648 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20648 bytes
+[VISION] Bridge: JPEG_RX_DONE|20648 bytes
+[VISION] Bridge: CRC_OK|20648 bytes
+[VISION] Bridge: USB_SEND_DONE|20648 bytes
+[VISION] Bridge: FRAME_STATS|ok=28 fail=0 retry=0 bytes=20648 ms=1039 heap=276920
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20741 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20741 bytes
+[VISION] Bridge: JPEG_RX_DONE|20741 bytes
+[VISION] Bridge: CRC_OK|20741 bytes
+[VISION] Rejected: 7 squares changed — hand or shadow?
+[VISION] Recovered move candidate from occupancy map: b1-->c3
+[VISION] Detected move; checking legality immediately: b1-->c3
+[VISION] Bridge: USB_SEND_DONE|20741 bytes
+[VISION] Bridge: FRAME_STATS|ok=29 fail=0 retry=0 bytes=20741 ms=1035 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20622 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20622 bytes
+[VISION] Bridge: JPEG_RX_DONE|20622 bytes
+[VISION] Bridge: CRC_OK|20622 bytes
+[VISION] Bridge: USB_SEND_DONE|20622 bytes
+[VISION] Bridge: FRAME_STATS|ok=30 fail=0 retry=0 bytes=20622 ms=1058 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20723 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20723 bytes
+[VISION] Bridge: JPEG_RX_DONE|20723 bytes
+[VISION] Bridge: CRC_OK|20723 bytes
+[VISION] Bridge: USB_SEND_DONE|20723 bytes
+[VISION] Bridge: FRAME_STATS|ok=31 fail=0 retry=0 bytes=20723 ms=1043 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21341 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21341 bytes
+[VISION] Bridge: JPEG_RX_DONE|21341 bytes
+[VISION] Bridge: CRC_OK|21341 bytes
+[VISION] Bridge: USB_SEND_DONE|21341 bytes
+[VISION] Bridge: FRAME_STATS|ok=32 fail=0 retry=0 bytes=21341 ms=1068 heap=276920
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21153 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21153 bytes
+[VISION] Bridge: JPEG_RX_DONE|21153 bytes
+[VISION] Bridge: CRC_OK|21153 bytes
+[VISION] Bridge: USB_SEND_DONE|21153 bytes
+[VISION] Bridge: FRAME_STATS|ok=33 fail=0 retry=0 bytes=21153 ms=1079 heap=276920
+[VISION] Detected move; checking legality immediately: e2-->e4
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21370 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21370 bytes
+[VISION] Bridge: JPEG_RX_DONE|21370 bytes
+[VISION] Bridge: CRC_OK|21370 bytes
+[VISION] Bridge: USB_SEND_DONE|21370 bytes
+[VISION] Bridge: FRAME_STATS|ok=34 fail=0 retry=0 bytes=21370 ms=1093 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|44706 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|44706 bytes
+[VISION] Bridge: JPEG_RX_DONE|44706 bytes
+[VISION] Bridge: CRC_OK|44706 bytes
+[VISION] Bridge: USB_SEND_DONE|44706 bytes
+[VISION] Bridge: FRAME_STATS|ok=35 fail=0 retry=0 bytes=44706 ms=2227 heap=253368
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|18387 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|18387 bytes
+[VISION] Bridge: JPEG_RX_DONE|18387 bytes
+[VISION] Bridge: CRC_OK|18387 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|18387 bytes
+[VISION] Bridge: FRAME_STATS|ok=36 fail=0 retry=0 bytes=18387 ms=950 heap=279992
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20612 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20612 bytes
+[VISION] Bridge: JPEG_RX_DONE|20612 bytes
+[VISION] Bridge: CRC_OK|20612 bytes
+[VISION] Recovered move candidate from occupancy map: c3-->e4
+[VISION] Detected move; checking legality immediately: c3-->e4
+[VISION] Bridge: USB_SEND_DONE|20612 bytes
+[VISION] Bridge: FRAME_STATS|ok=37 fail=0 retry=0 bytes=20612 ms=1042 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20048 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20048 bytes
+[VISION] Bridge: JPEG_RX_DONE|20048 bytes
+[VISION] Bridge: CRC_OK|20048 bytes
+[VISION] Bridge: USB_SEND_DONE|20048 bytes
+[VISION] Bridge: FRAME_STATS|ok=38 fail=0 retry=0 bytes=20048 ms=1032 heap=277944
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|19757 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|19757 bytes
+[VISION] Bridge: JPEG_RX_DONE|19757 bytes
+[VISION] Bridge: CRC_OK|19757 bytes
+[VISION] Bridge: USB_SEND_DONE|19757 bytes
+[VISION] Bridge: FRAME_STATS|ok=39 fail=0 retry=0 bytes=19757 ms=1019 heap=277944
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|19882 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|19882 bytes
+[VISION] Bridge: JPEG_RX_DONE|19882 bytes
+[VISION] Bridge: CRC_OK|19882 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|19882 bytes
+[VISION] Bridge: FRAME_STATS|ok=40 fail=0 retry=0 bytes=19882 ms=1022 heap=277944
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|19181 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|19181 bytes
+[VISION] Bridge: JPEG_RX_DONE|19181 bytes
+[VISION] Bridge: CRC_OK|19181 bytes
+[VISION] Rejected: 16 squares changed — hand or shadow?
+[VISION] Bridge: USB_SEND_DONE|19181 bytes
+[VISION] Bridge: FRAME_STATS|ok=41 fail=0 retry=0 bytes=19181 ms=983 heap=278968
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|18323 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|18323 bytes
+[VISION] Bridge: JPEG_RX_DONE|18323 bytes
+[VISION] Bridge: CRC_OK|18323 bytes
+[VISION] Rejected: frame is blurred (sharpness 22.6)
+[VISION] Bridge: USB_SEND_DONE|18323 bytes
+[VISION] Bridge: FRAME_STATS|ok=42 fail=0 retry=0 bytes=18323 ms=937 heap=279992
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|19062 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|19062 bytes
+[VISION] Bridge: JPEG_RX_DONE|19062 bytes
+[VISION] Bridge: CRC_OK|19062 bytes
+[VISION] Bridge: USB_SEND_DONE|19062 bytes
+[VISION] Bridge: FRAME_STATS|ok=43 fail=0 retry=0 bytes=19062 ms=991 heap=278968
+[VISION] Rejected: 7 squares changed — hand or shadow?
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: REFRESH_CHECK
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21384 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21384 bytes
+[VISION] Bridge: JPEG_RX_DONE|21384 bytes
+[VISION] Bridge: CRC_OK|21384 bytes
+[VISION] Recovered move candidate from occupancy map: f1-->b5
+[VISION] Detected move; checking legality immediately: f1-->b5
+[VISION] Bridge: USB_SEND_DONE|21384 bytes
+[VISION] Bridge: FRAME_STATS|ok=44 fail=0 retry=0 bytes=21384 ms=1061 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21283 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21283 bytes
+[VISION] Bridge: JPEG_RX_DONE|21283 bytes
+[VISION] Bridge: CRC_OK|21283 bytes
+[VISION] Bridge: USB_SEND_DONE|21283 bytes
+[VISION] Bridge: FRAME_STATS|ok=45 fail=0 retry=0 bytes=21283 ms=1064 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21282 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21282 bytes
+[VISION] Bridge: JPEG_RX_DONE|21282 bytes
+[VISION] Bridge: CRC_OK|21282 bytes
+[VISION] Bridge: USB_SEND_DONE|21282 bytes
+[VISION] Bridge: FRAME_STATS|ok=46 fail=0 retry=0 bytes=21282 ms=1070 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21208 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21208 bytes
+[VISION] Bridge: JPEG_RX_DONE|21208 bytes
+[VISION] Bridge: CRC_OK|21208 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|21208 bytes
+[VISION] Bridge: FRAME_STATS|ok=47 fail=0 retry=0 bytes=21208 ms=1085 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21300 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21300 bytes
+[VISION] Bridge: JPEG_RX_DONE|21300 bytes
+[VISION] Bridge: CRC_OK|21300 bytes
+[VISION] Detected move; checking legality immediately: f2-->f3
+[VISION] Bridge: USB_SEND_DONE|21300 bytes
+[VISION] Bridge: FRAME_STATS|ok=48 fail=0 retry=0 bytes=21300 ms=1069 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20976 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20976 bytes
+[VISION] Bridge: JPEG_RX_DONE|20976 bytes
+[VISION] Bridge: CRC_OK|20976 bytes
+[VISION] Bridge: USB_SEND_DONE|20976 bytes
+[VISION] Bridge: FRAME_STATS|ok=49 fail=0 retry=0 bytes=20976 ms=1072 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21317 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21317 bytes
+[VISION] Bridge: JPEG_RX_DONE|21317 bytes
+[VISION] Bridge: CRC_OK|21317 bytes
+[VISION] Bridge: USB_SEND_DONE|21317 bytes
+[VISION] Bridge: FRAME_STATS|ok=50 fail=0 retry=0 bytes=21317 ms=1071 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21080 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21080 bytes
+[VISION] Bridge: JPEG_RX_DONE|21080 bytes
+[VISION] Bridge: CRC_OK|21080 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|21080 bytes
+[VISION] Bridge: FRAME_STATS|ok=51 fail=0 retry=0 bytes=21080 ms=1056 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|18795 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|18795 bytes
+[VISION] Bridge: JPEG_RX_DONE|18795 bytes
+[VISION] Bridge: CRC_OK|18795 bytes
+[VISION] Bridge: USB_SEND_DONE|18795 bytes
+[VISION] Bridge: FRAME_STATS|ok=52 fail=0 retry=0 bytes=18795 ms=953 heap=278968
+[VISION] Rejected: frame is blurred (sharpness 23.6)
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21485 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21485 bytes
+[VISION] Bridge: JPEG_RX_DONE|21485 bytes
+[VISION] Bridge: CRC_OK|21485 bytes
+[VISION] Bridge: USB_SEND_DONE|21485 bytes
+[VISION] Bridge: FRAME_STATS|ok=53 fail=0 retry=0 bytes=21485 ms=1078 heap=276920
+[VISION] Recovered move candidate from occupancy map: f3-->e4
+[VISION] Detected move; checking legality immediately: f3-->e4
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20860 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20860 bytes
+[VISION] Bridge: JPEG_RX_DONE|20860 bytes
+[VISION] Bridge: CRC_OK|20860 bytes
+[VISION] Bridge: USB_SEND_DONE|20860 bytes
+[VISION] Bridge: FRAME_STATS|ok=54 fail=0 retry=0 bytes=20860 ms=1073 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20558 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20558 bytes
+[VISION] Bridge: JPEG_RX_DONE|20558 bytes
+[VISION] Bridge: CRC_OK|20558 bytes
+[VISION] Bridge: USB_SEND_DONE|20558 bytes
+[VISION] Bridge: FRAME_STATS|ok=55 fail=0 retry=0 bytes=20558 ms=1055 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20818 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20818 bytes
+[VISION] Bridge: JPEG_RX_DONE|20818 bytes
+[VISION] Bridge: CRC_OK|20818 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|20818 bytes
+[VISION] Bridge: FRAME_STATS|ok=56 fail=0 retry=0 bytes=20818 ms=1044 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20867 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20867 bytes
+[VISION] Bridge: JPEG_RX_DONE|20867 bytes
+[VISION] Bridge: CRC_OK|20867 bytes
+[VISION] Rejected: 6 squares changed — hand or shadow?
+[VISION] Bridge: USB_SEND_DONE|20867 bytes
+[VISION] Bridge: FRAME_STATS|ok=57 fail=0 retry=0 bytes=20867 ms=1068 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: RETRY_CAPTURE|BAD_CAMERA_HEADER
+[VISION] Bridge: UART_STALE_DROPPED|685 bytes
+[VISION] Bridge: CAMERA_PROBE_STARTED
+[VISION] Bridge: CAMERA_NOT_READY|pings=12 rx=5669 last=78 no response
+[VISION] Bridge: ERROR|CAMERA_NOT_READY_AFTER_FRAME_FAILURE
+[VISION] Bridge: FRAME_STATS|ok=57 fail=1 retry=1 last=20867 ms=6611 heap=298428
+[VISION] Camera request failed: تعذر استلام الفريم من COM10: EERR,BRIDGE_CAMERA_NOT_READY_AFTER_FRAME_FAILURE
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: REFRESH_CHECK
+[VISION] Bridge: USB_READY
+[VISION] Bridge: USB_BRIDGE_READY
+[VISION] Bridge: CAMERA_PROBE_ATTEMPT|1/3
+[VISION] Bridge: CAMERA_PROBE_STARTED
+[VISION] Bridge: CAMERA_READY
+[VISION] Bridge: CAMERA_READY_ACK
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21436 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21436 bytes
+[VISION] Bridge: JPEG_RX_DONE|21436 bytes
+[VISION] Bridge: CRC_OK|21436 bytes
+[VISION] Detected move; checking legality immediately: g1-->f3
+[VISION] Bridge: USB_SEND_DONE|21436 bytes
+[VISION] Bridge: FRAME_STATS|ok=58 fail=1 retry=1 bytes=21436 ms=2354 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|44648 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|44648 bytes
+[VISION] Bridge: JPEG_RX_DONE|44648 bytes
+[VISION] Bridge: CRC_OK|44648 bytes
+[VISION] Bridge: USB_SEND_DONE|44648 bytes
+[VISION] Bridge: FRAME_STATS|ok=59 fail=1 retry=1 bytes=44648 ms=2654 heap=253368
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21449 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21449 bytes
+[VISION] Bridge: JPEG_RX_DONE|21449 bytes
+[VISION] Bridge: CRC_OK|21449 bytes
+[VISION] Bridge: USB_SEND_DONE|21449 bytes
+[VISION] Bridge: FRAME_STATS|ok=60 fail=1 retry=1 bytes=21449 ms=1077 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21424 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21424 bytes
+[VISION] Bridge: JPEG_RX_DONE|21424 bytes
+[VISION] Bridge: CRC_OK|21424 bytes
+[VISION] Bridge: USB_SEND_DONE|21424 bytes
+[VISION] Bridge: FRAME_STATS|ok=61 fail=1 retry=1 bytes=21424 ms=1650 heap=276920
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21265 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21265 bytes
+[VISION] Bridge: JPEG_RX_DONE|21265 bytes
+[VISION] Bridge: CRC_OK|21265 bytes
+[VISION] Bridge: USB_SEND_DONE|21265 bytes
+[VISION] Bridge: FRAME_STATS|ok=62 fail=1 retry=1 bytes=21265 ms=1056 heap=276920
+[VISION] Detected move; checking legality immediately: b5-->a4
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|17740 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|17740 bytes
+[VISION] Bridge: JPEG_RX_DONE|17740 bytes
+[VISION] Bridge: CRC_OK|17740 bytes
+[VISION] Bridge: USB_SEND_DONE|17740 bytes
+[VISION] Bridge: FRAME_STATS|ok=63 fail=1 retry=1 bytes=17740 ms=930 heap=279992
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|16977 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|16977 bytes
+[VISION] Bridge: JPEG_RX_DONE|16977 bytes
+[VISION] Bridge: CRC_OK|16977 bytes
+[VISION] Bridge: USB_SEND_DONE|16977 bytes
+[VISION] Bridge: FRAME_STATS|ok=64 fail=1 retry=1 bytes=16977 ms=891 heap=281016
+[VISION] Rejected: frame is blurred (sharpness 24.4)
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: REFRESH_CHECK
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20801 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20801 bytes
+[VISION] Bridge: JPEG_RX_DONE|20801 bytes
+[VISION] Bridge: CRC_OK|20801 bytes
+[VISION] Bridge: USB_SEND_DONE|20801 bytes
+[VISION] Bridge: FRAME_STATS|ok=65 fail=1 retry=1 bytes=20801 ms=1061 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20593 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20593 bytes
+[VISION] Bridge: JPEG_RX_DONE|20593 bytes
+[VISION] Bridge: CRC_OK|20593 bytes
+[VISION] Bridge: USB_SEND_DONE|20593 bytes
+[VISION] Bridge: FRAME_STATS|ok=66 fail=1 retry=1 bytes=20593 ms=1051 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|42629 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|42629 bytes
+[VISION] Bridge: JPEG_RX_DONE|42629 bytes
+[VISION] Bridge: CRC_OK|42629 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|42629 bytes
+[VISION] Bridge: FRAME_STATS|ok=67 fail=1 retry=1 bytes=42629 ms=2334 heap=255416
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|20938 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|20938 bytes
+[VISION] Bridge: JPEG_RX_DONE|20938 bytes
+[VISION] Bridge: CRC_OK|20938 bytes
+[VISION] Bridge: USB_SEND_DONE|20938 bytes
+[VISION] Bridge: FRAME_STATS|ok=68 fail=1 retry=1 bytes=20938 ms=1044 heap=276920
+[VISION] Detected move; checking legality immediately: d4-->e5
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|18663 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|18663 bytes
+[VISION] Bridge: JPEG_RX_DONE|18663 bytes
+[VISION] Bridge: CRC_OK|18663 bytes
+[VISION] Bridge: USB_SEND_DONE|18663 bytes
+[VISION] Bridge: FRAME_STATS|ok=69 fail=1 retry=1 bytes=18663 ms=968 heap=278968
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|18708 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|18708 bytes
+[VISION] Bridge: JPEG_RX_DONE|18708 bytes
+[VISION] Bridge: CRC_OK|18708 bytes
+[VISION] Bridge: USB_SEND_DONE|18708 bytes
+[VISION] Bridge: FRAME_STATS|ok=70 fail=1 retry=1 bytes=18708 ms=952 heap=278968
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|18650 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|18650 bytes
+[VISION] Bridge: JPEG_RX_DONE|18650 bytes
+[VISION] Bridge: CRC_OK|18650 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|18650 bytes
+[VISION] Bridge: FRAME_STATS|ok=71 fail=1 retry=1 bytes=18650 ms=955 heap=278968
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21271 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21271 bytes
+[VISION] Bridge: JPEG_RX_DONE|21271 bytes
+[VISION] Bridge: CRC_OK|21271 bytes
+[VISION] Bridge: USB_SEND_DONE|21271 bytes
+[VISION] Bridge: FRAME_STATS|ok=72 fail=1 retry=1 bytes=21271 ms=1076 heap=276920
+[VISION] Recovered move candidate from occupancy map: b2-->b3
+[VISION] Detected move; checking legality immediately: b2-->b3
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21467 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21467 bytes
+[VISION] Bridge: JPEG_RX_DONE|21467 bytes
+[VISION] Bridge: CRC_OK|21467 bytes
+[VISION] Bridge: USB_SEND_DONE|21467 bytes
+[VISION] Bridge: FRAME_STATS|ok=73 fail=1 retry=1 bytes=21467 ms=1072 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21408 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21408 bytes
+[VISION] Bridge: JPEG_RX_DONE|21408 bytes
+[VISION] Bridge: CRC_OK|21408 bytes
+[VISION] Bridge: USB_SEND_DONE|21408 bytes
+[VISION] Bridge: FRAME_STATS|ok=74 fail=1 retry=1 bytes=21408 ms=1090 heap=276920
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21369 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21369 bytes
+[VISION] Bridge: JPEG_RX_DONE|21369 bytes
+[VISION] Bridge: CRC_OK|21369 bytes
+[VISION] Baseline saved (mode=accepted move)
+[VISION] Bridge: USB_SEND_DONE|21369 bytes
+[VISION] Bridge: FRAME_STATS|ok=75 fail=1 retry=1 bytes=21369 ms=1063 heap=276920
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Bridge: ARM_PING_SENT
+[VISION] Physical button received: PLAY_STOP
+[VISION] Bridge: CAPTURE_REQUEST|1/3
+[VISION] Bridge: CAPTURE_SENT|1/3
+[VISION] Bridge: CAMERA_HEADER_OK
+[VISION] Bridge: JPEG_LENGTH|21126 bytes
+[VISION] Bridge: HEAP_BEFORE_BUFFER|free=298428
+[VISION] Bridge: JPEG_RX_START|21126 bytes
+[VISION] Bridge: JPEG_RX_DONE|21126 bytes
+[VISION] Bridge: CRC_OK|21126 bytes
+[VISION] Bridge: USB_SEND_DONE|21126 bytes
+[VISION] Bridge: FRAME_STATS|ok=76 fail=1 retry=1 bytes=21126 ms=1078 heap=276920
+[VISION] Recovered move candidate from occupancy map: f3-->e5
+[VISION] Detected move; checking legality immediately: f3-->e5
