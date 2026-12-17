@@ -1,0 +1,615 @@
+{
+  "_comment": [
+    "COORDINATE SYSTEM: arm base is the origin.",
+    "X = forward (away from operator), Y = left, Z = up.",
+    "Board placement: a1 at (board_origin_x_mm, board_origin_y_mm).",
+    "With board_yaw_deg=0: file increases along +X, rank increases along +Y.",
+    "Board surface Z is measured from the base plane; above the base is positive.",
+    "",
+    "IK CONVENTION (elbow_branch=-1 selects the current measured arm pose):",
+    "Current user dimensions have been loaded, but calibration_confirmed is false until the updated joint-axis model is measured.",
+    "The planar solver uses 125 mm from elbow to wrist-tilt axis (90 mm link + 35 mm wrist offset); the 45 degree shoulder mounting tilt remains an approximate zero calibration.",
+    "  CH0 base yaw  : zero=85° faces board-forward (+X); servo = zero + yaw_deg",
+    "  CH1 shoulder  : zero=0, direction=+1; q1 is measured from horizontal, so servo 90 points SE straight up",
+    "  CH2 elbow     : zero=40 is straight; servo=zero - q2_deg",
+    "  CH3 wrist_rot : fixed angle from wrist_rotate_deg",
+    "  CH4 wrist_tilt: zero=90 is straight with EW; servo=zero + q3_deg",
+    "  CH5 gripper   : direct angle",
+    "",
+    "Zero-point calibration: move each joint to its physical zero (reference angle)",
+    "and record the servo pulse that achieves that position as 'zero' in degrees.",
+    "Physical zero is the pose where geometric angle = 0:",
+    "  CH0: servo 85° faces straight forward (+X direction) for this provisional board setup",
+    "  CH1: servo 0 means SE horizontal; servo 90 means SE vertical upward",
+    "  CH2: servo 40 means EW is collinear with SE (q2=0)",
+    "  Observed pickup reference: CH0..CH5=[90,161,180,90,44,90] holds the piece at the nearest front square.",
+    "  CH4: servo 90 means wrist tool is collinear with EW (q3=0)",
+    "",
+    "HOME targets: CH0..CH5=[90,180,180,90,0,90] degrees."
+  ],
+  "enabled": false,
+  "calibration_confirmed": false,
+  "axis_order": "base_shoulder_elbow_wrist_rotate_wrist_tilt_gripper",
+  "port": "COM8",
+  "baud": 115200,
+  "board_origin_x_mm": 229.0,
+  "board_origin_y_mm": 70.0,
+  "board_yaw_deg": 90.0,
+  "board_file_direction": -1,
+  "board_diagonal_mm": null,
+  "square_mm": 22.0,
+  "piece_height_ratio_pct": 60.0,
+  "board_surface_z_mm": -43.0,
+  "base_axis_height_mm": 58.0,
+  "base_height_mm": 42.0,
+  "upper_arm_mm": 119.0,
+  "forearm_mm": 125.0,
+  "tool_length_mm": 125.0,
+  "grip_height_mm": 6.6,
+  "approach_height_mm": 30.0,
+  "cartesian_step_mm": 25.0,
+  "wrist_rotate_deg": 90.0,
+  "gripper_open_deg": 115.0,
+  "gripper_closed_deg": 88.0,
+  "move_ms": 8000,
+  "move_speed_dps": 50.0,
+  "elbow_branch": -1,
+  "capture_side": "east",
+  "capture_pose": [145.0, 50.0, 115.0, 90.0, 0.0],
+  "square_poses": {
+    "d8": [
+      85.2,
+      101.6,
+      180.0,
+      90.0,
+      11.2,
+      90.0
+    ],
+    "c6": [
+      97.3,
+      85.0,
+      164.8,
+      90.0,
+      26.0,
+      145.0
+    ],
+    "e7": [
+      71.5,
+      90.6,
+      170.8,
+      90.0,
+      19.9,
+      100.0
+    ],
+    "d7": [
+      88.5,
+      96.6,
+      175.8,
+      90.0,
+      21.4,
+      100.0
+    ],
+    "c7": [
+      103.5,
+      106.6,
+      180.0,
+      90.0,
+      27.9,
+      100.0
+    ],
+    "b7": [
+      114.5,
+      100.2,
+      180.0,
+      91.0,
+      35.9,
+      100.0
+    ],
+    "a8": [
+      129.9,
+      97.9,
+      176.9,
+      90.0,
+      29.4,
+      90.0
+    ],
+    "a7": [
+      127.7,
+      86.6,
+      168.9,
+      90.0,
+      33.2,
+      108.3
+    ],
+    "h8": [
+      29.0,
+      86.9,
+      166.7,
+      89.2,
+      23.0,
+      90.0
+    ],
+    "g8": [
+      39.5,
+      105.9,
+      179.4,
+      89.5,
+      27.7,
+      90.0
+    ],
+    "f8": [
+      53.1,
+      106.8,
+      179.2,
+      89.8,
+      17.8,
+      90.0
+    ],
+    "e8": [
+      68.1,
+      102.8,
+      180.0,
+      89.8,
+      14.8,
+      90.0
+    ],
+    "c8": [
+      106.0,
+      107.6,
+      180.0,
+      90.0,
+      15.2,
+      90.0
+    ],
+    "b8": [
+      119.5,
+      101.9,
+      180.0,
+      90.6,
+      26.0,
+      91.6
+    ],
+    "c5": [
+      97.3,
+      77.0,
+      154.8,
+      90.0,
+      29.0,
+      145.0
+    ],
+    "e6": [
+      71.5,
+      90.6,
+      170.8,
+      90.0,
+      32.9,
+      100.0
+    ],
+    "f7": [
+      56.3,
+      94.1,
+      172.1,
+      89.8,
+      27.1,
+      96.4
+    ],
+    "g7": [
+      43.0,
+      89.0,
+      168.3,
+      89.6,
+      30.9,
+      95.7
+    ],
+    "h7": [
+      37.5,
+      81.1,
+      162.7,
+      89.3,
+      30.1,
+      95.4
+    ],
+    "a6": [
+      118.2,
+      80.1,
+      160.5,
+      90.0,
+      33.4,
+      128.2
+    ],
+    "b6": [
+      107.5,
+      83.8,
+      163.5,
+      90.1,
+      31.1,
+      129.9
+    ],
+    "d6": [
+      84.8,
+      92.3,
+      166.7,
+      90.0,
+      28.3,
+      118.7
+    ],
+    "f6": [
+      61.3,
+      86.4,
+      167.1,
+      89.8,
+      31.4,
+      100.7
+    ],
+    "g6": [
+      50.4,
+      79.9,
+      162.3,
+      89.6,
+      34.2,
+      99.9
+    ],
+    "h6": [
+      44.2,
+      82.1,
+      156.3,
+      89.3,
+      35.8,
+      100.1
+    ],
+    "a5": [
+      113.6,
+      69.5,
+      146.8,
+      89.8,
+      33.7,
+      149.6
+    ],
+    "b5": [
+      106.7,
+      72.6,
+      150.6,
+      89.8,
+      30.9,
+      149.6
+    ],
+    "h5": [
+      47.3,
+      69.5,
+      148.7,
+      89.3,
+      40.3,
+      104.9
+    ],
+    "g5": [
+      57.1,
+      79.9,
+      154.4,
+      89.6,
+      38.8,
+      104.9
+    ]
+  },
+  "square_pose_estimates": {
+    "a2": [
+      103.64,
+      41.0,
+      114.05,
+      89.46,
+      34.29,
+      180.0
+    ],
+    "b2": [
+      96.99,
+      36.23,
+      110.33,
+      88.68,
+      27.59,
+      180.0
+    ],
+    "c2": [
+      93.99,
+      45.94,
+      118.93,
+      89.51,
+      30.14,
+      180.0
+    ],
+    "g2": [
+      76.53,
+      51.56,
+      123.24,
+      89.32,
+      49.57,
+      137.37
+    ],
+    "h2": [
+      64.89,
+      56.34,
+      127.81,
+      89.33,
+      53.88,
+      118.94
+    ],
+    "a3": [
+      105.4,
+      47.5,
+      121.51,
+      89.15,
+      32.47,
+      180.0
+    ],
+    "b3": [
+      100.23,
+      48.66,
+      123.95,
+      89.09,
+      28.95,
+      180.0
+    ],
+    "c3": [
+      95.31,
+      56.29,
+      130.98,
+      89.67,
+      29.86,
+      178.15
+    ],
+    "d3": [
+      84.6,
+      55.58,
+      132.56,
+      89.63,
+      32.95,
+      156.88
+    ],
+    "e3": [
+      84.08,
+      56.81,
+      127.76,
+      89.45,
+      42.4,
+      148.05
+    ],
+    "f3": [
+      77.34,
+      58.69,
+      130.8,
+      89.49,
+      43.75,
+      142.25
+    ],
+    "g3": [
+      68.99,
+      65.44,
+      140.28,
+      89.57,
+      47.94,
+      113.94
+    ],
+    "h3": [
+      58.98,
+      61.22,
+      134.78,
+      89.33,
+      49.36,
+      114.27
+    ],
+    "a4": [
+      109.61,
+      58.5,
+      134.15,
+      89.48,
+      33.09,
+      169.34
+    ],
+    "b4": [
+      103.34,
+      60.85,
+      137.37,
+      89.47,
+      30.1,
+      168.91
+    ],
+    "c4": [
+      96.51,
+      66.69,
+      143.01,
+      89.84,
+      29.54,
+      160.81
+    ],
+    "d4": [
+      83.21,
+      68.12,
+      145.71,
+      89.84,
+      34.96,
+      147.98
+    ],
+    "e4": [
+      80.17,
+      72.12,
+      146.16,
+      89.7,
+      40.6,
+      137.57
+    ],
+    "f4": [
+      73.01,
+      75.91,
+      149.35,
+      89.74,
+      42.32,
+      115.13
+    ],
+    "g4": [
+      62.98,
+      72.54,
+      147.28,
+      89.59,
+      43.34,
+      109.45
+    ],
+    "h4": [
+      53.13,
+      65.72,
+      141.74,
+      89.32,
+      44.83,
+      109.58
+    ],
+    "d5": [
+      82.48,
+      78.08,
+      156.48,
+      89.99,
+      31.93,
+      132.85
+    ],
+    "e5": [
+      75.25,
+      80.71,
+      157.46,
+      89.83,
+      36.1,
+      123.07
+    ],
+    "f5": [
+      67.72,
+      82.25,
+      159.41,
+      89.79,
+      37.44,
+      104.86
+    ]
+  },
+  "square_pose_history": {
+    "rank8_before_d8_reference": {
+      "a8": [
+        134.6,
+        101.7,
+        180.0,
+        90.0,
+        42.8,
+        145.0
+      ],
+      "b8": [
+        121.6,
+        96.5,
+        171.4,
+        90.0,
+        28.6,
+        145.0
+      ],
+      "c8": [
+        109.2,
+        105.8,
+        180.0,
+        90.0,
+        29.3,
+        90.0
+      ],
+      "e8": [
+        71.5,
+        104.7,
+        180.0,
+        90.0,
+        24.9,
+        100.0
+      ]
+    }
+  },
+  "axes": [
+    {
+      "channel": 0,
+      "us0": 600,
+      "us180": 2400,
+      "lo": 0.0,
+      "hi": 180.0,
+      "home": 90.0,
+      "inv": 0,
+      "vmax": 60,
+      "acc": 150,
+      "zero": 85.0,
+      "direction": 1,
+      "offset": 0.0,
+      "_note": "Base yaw. Provisional zero=85 when turret faces +X."
+    },
+    {
+      "channel": 1,
+      "us0": 600,
+      "us180": 2400,
+      "lo": 0.0,
+      "hi": 180.0,
+      "home": 180.0,
+      "inv": 0,
+      "vmax": 40,
+      "acc": 100,
+      "zero": 0.0,
+      "direction": 1,
+      "offset": 0.0,
+      "_note": "Shoulder pitch. q1 is measured from horizontal. CH1=90 makes SE point straight up; HOME target is 180."
+    },
+    {
+      "channel": 2,
+      "us0": 600,
+      "us180": 2400,
+      "lo": 0.0,
+      "hi": 180.0,
+      "home": 180.0,
+      "inv": 0,
+      "vmax": 45,
+      "acc": 120,
+      "zero": 40.0,
+      "direction": -1,
+      "offset": 0.0,
+      "_note": "Elbow pitch. CH2=40 means EW is straight with SE; direction is reversed."
+    },
+    {
+      "channel": 3,
+      "us0": 600,
+      "us180": 2400,
+      "lo": 0.0,
+      "hi": 180.0,
+      "home": 90.0,
+      "inv": 0,
+      "vmax": 60,
+      "acc": 150,
+      "zero": 90.0,
+      "direction": 1,
+      "offset": 0.0,
+      "_note": "Wrist rotation (CH3). Set by wrist_rotate_deg. Constant during board moves."
+    },
+    {
+      "channel": 4,
+      "us0": 600,
+      "us180": 2400,
+      "lo": 0.0,
+      "hi": 180.0,
+      "home": 0.0,
+      "inv": 0,
+      "vmax": 60,
+      "acc": 150,
+      "zero": 90.0,
+      "direction": 1,
+      "offset": 0.0,
+      "_note": "Wrist tilt. CH4=90 keeps the wrist tool straight with EW."
+    },
+    {
+      "channel": 5,
+      "us0": 600,
+      "us180": 2400,
+      "lo": 0.0,
+      "hi": 180.0,
+      "home": 90.0,
+      "inv": 0,
+      "vmax": 60,
+      "acc": 150,
+      "zero": 90.0,
+      "direction": 1,
+      "offset": 0.0,
+      "_note": "Gripper. 115=open, 88=closed."
+    }
+  ]
+}
